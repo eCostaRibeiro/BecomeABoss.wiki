@@ -1,1 +1,20 @@
-Para iniciar qual a importância do Git
+# Git / Github
+
+
+
+### Importância de usar o Git
+
+Quando estamos trabalhando em coop a coisa que mais dá trabalho é em como manter todos os participantes do projeto com arquivos atualizados e, principalmente, em como manter o projeto funcionando mesmo com todos mexendo nele. As vezes acontencem problemas de arquivos duplicados, as vezes alguém faz porcaria e apaga o que não pode... ou ainda, apaga o que não precisa sem saber quem poderia precisar e muitas outras situações. Pra resolver esse tipo de coisa existe o Git.
+
+
+##### Mas o git serve pra quê?
+Na verdade o Git é um sistema de versionamento de arquivos, ou seja, ele serve para controlar as versões de um projeto como um todo. 
+Sempre que colocamos um projeto dentro do monitoramento do Git, ele vai fazer uma espécie de virtualização desses arquivos. Para cada arquivo/diretório, o Git vai fazer um histórico que conterá o "estado" desses arquivos. E ainda vai permitir que você realize alterações nesses arquivos como se você estivesse usando apenas UMA instância do arquivo mas em vários ambientes. Pense que é como comer bolo de vó: toda vez que ela faz um bolo, ele vira uma instância da receita que só a vó sabe fazer, e essa instância pode ser comida tanto na casa da vó quanto na sua própria casa. Ou ainda, vc pode fazer uma marmita para comer um pedaço do bolo no trabalho, na academia... e quando o bolo acabar basta você voltar pra casa da vó e pegar outro bolo (afinal avós são notoriamente repositórios infinitos de bolos). O Git vai então nossa vó e vai nos servir os arquivos no estado (instância) que escolhermos e em cada lugar que clonarmos um repositório, teremos instâncias únicas dos arquivos, ou seja, trabalheremos sempre com UM MESMO arquivo.
+
+
+##### Mas não dá pra resolver tudo usando um drive virtual?
+Supostamente sim. Mas com certeza não de um jeito otimizado. E em especial, não com a liberdade que o Git te dá para manter os arquivos, ou seja, criar e editar os arquivos com tantas opções.  
+Citei a cima algumas situações problemáticas que podem acontecer, mas o mais importante é que temos que ter mente que tudo pode dar errado, inclusive o drive pode deixar de funcionar (como no caso do [copy](http://www.copy.com)). Então é bom já começarmos a nos acostumar com a ideia de usar um repositório remoto para uma versão estável e trabalhar com os arquivos locamente onde vc "controla" o que acontece com eles. Mas com a segurança de que todos os participantes do projeto sempre terão TODAS as versões do projeto.
+
+
+##### Tá mas e como o Git realmente funciona?
