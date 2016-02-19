@@ -11,11 +11,11 @@
 
 * *origin* - é o atalho referente ao repositório remoto
 
-* *commit* - é a confirmação de operações realizadas em uma branch, é um printscreen do estado dos arquivos
+* *commit* - é a confirmação de operações realizadas em uma branch, é um snapshot do estado dos arquivos
 
 * *branch* - é um fluxo/caminho para a realização das atividades
 
-* *HEAD* - é um ponteiro para o último "printscreen" do projeto dentro de uma branch específica
+* *HEAD* - é um ponteiro para o último snapshot do projeto dentro de uma branch específica
 
 * *SHA* - chave hash utilizada para identificar unicamente cada commit
 
