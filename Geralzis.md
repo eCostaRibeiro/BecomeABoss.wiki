@@ -25,7 +25,7 @@
 
 ### Config
 * **git config --global user.name "user_name"** - *seta o nome do autor no sistema*
-* **git config --global user.email email @ email.com** - *seta o email do autor no sistema*
+* **git config --global user.email "email_do_peão"** - *seta o email do autor no sistema*
 
 ### Workflow
 * **git init** - *inicializa um novo repositório GIT*
