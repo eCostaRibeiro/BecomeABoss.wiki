@@ -47,7 +47,7 @@
 * **git branch -d <branch_name>** - *deleta uma branch*
 
 ### Collaborating
-* **git clone** - *clona um repositório remoto para um repositório local*
+* **git clone <https://url...git>** - *clona um repositório remoto para um repositório local*
 * **git remote -v** - *lista os endereços remotos do projeto Git*
 * **git fetch** - *faz o download dos últimos arquivos de uma branch remota para uma branch local*
 * **git merge <branch_name>** - *faz a fusão dos arquivos de uma branch alvo para a branch ativa*
