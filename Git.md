@@ -33,5 +33,5 @@ Basicamente existem dois tipos de arquivos no Git os monitorados e os não monit
      *Neste estado os arquivos já estão armazenados como versão final*
 
 Então pra resumir o assunto de um modo geral o workflow nada mais é que:
-![](https://git-scm.com/figures/18333fig0106-tn.png)
+      ![](https://git-scm.com/figures/18333fig0106-tn.png)
 
