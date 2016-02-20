@@ -22,3 +22,10 @@ Ele realmente funciona bem! (o.O)
 Basicamente existem dois tipos de arquivos no Git os monitorados e os não monitorados.
 * **arquivos não monitorados**  
 *são os arquivos que não serão parte do projeto em sí, e sim arquivos de configuração local (coisas príprias do windows... temps e tals...). A forma mais segura de ignorar um arquivo é através de um arquivo de configuração do próprio Git chamdo ".gitignore". Nesse arquivo ficam contidos extensões e diretórios que serão ignorados pelo Git quando estivermos fazendo o versionamento do projeto.* [Exemplo](https://gist.github.com/BanksySan/8254dc2068658ef82389).
+
+* **arquivos monitorados**  
+*são arquivos que fazem parte do histórico que o Git salva do projeto. Esses arquivos podem estar em três estados:
+>+ modificado
+>+ preparado
+>+ consolidado
+
