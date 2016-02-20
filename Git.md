@@ -20,5 +20,5 @@ Citei a cima algumas situações problemáticas que podem acontecer, mas o mais 
 ##### Tá mas e como o Git realmente funciona?
 Ele realmente funciona bem! (o.O)  
 Basicamente existem dois tipos de arquivos no Git os monitorados e os não monitorados.
-* arquivos não monitorados  
+* **arquivos não monitorados**  
 *são os arquivos que não serão parte do projeto em sí, e sim arquivos de configuração local (coisas príprias do windows... temps e tals...). A forma mais segura de ignorar um arquivo é através de um arquivo de configuração do próprio Git chamdo ".gitignore". Nesse arquivo ficam contidos extensões e diretórios que serão ignorados pelo Git quando estivermos fazendo o versionamento do projeto.* [Exemplo](https://gist.github.com/BanksySan/8254dc2068658ef82389).
