@@ -25,7 +25,7 @@
 
 ### Config
 * **git config --global user.name "user_name"** - *seta o nome do autor no sistema*
-* **git config --global user.email email@email.com** - *seta o email do autor no sistema*
+* **git config --global user.email email @ email.com** - *seta o email do autor no sistema*
 
 ### Workflow
 * **git init** - *inicializa um novo repositório GIT*
@@ -47,7 +47,7 @@
 * **git branch -d <branch_name>** - *deleta uma branch*
 
 ### Collaborating
-* **git clone <https://url...git>** - *clona um repositório remoto para um repositório local*
+* **git clone <url_do_projeto.git>** - *clona um repositório remoto para um repositório local*
 * **git remote -v** - *lista os endereços remotos do projeto Git*
 * **git fetch** - *faz o download dos últimos arquivos de uma branch remota para uma branch local*
 * **git merge <branch_name>** - *faz a fusão dos arquivos de uma branch alvo para a branch ativa*
