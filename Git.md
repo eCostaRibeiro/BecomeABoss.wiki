@@ -1,5 +1,3 @@
-# Git / Github
-
 #geralzis
 [curso de git da codecademy](https://www.codecademy.com/learn/learn-git)  
 [tutorial/documentação do git pt-Br](https://git-scm.com/book/pt-br/v1/Primeiros-passos)
