@@ -24,8 +24,14 @@ Basicamente existem dois tipos de arquivos no Git os monitorados e os não monit
 *são os arquivos que não serão parte do projeto em sí, e sim arquivos de configuração local (coisas príprias do windows... temps e tals...). A forma mais segura de ignorar um arquivo é através de um arquivo de configuração do próprio Git chamdo ".gitignore". Nesse arquivo ficam contidos extensões e diretórios que serão ignorados pelo Git quando estivermos fazendo o versionamento do projeto.* [Exemplo](https://gist.github.com/BanksySan/8254dc2068658ef82389).
 
 * **arquivos monitorados**  
-*são arquivos que fazem parte do histórico que o Git salva do projeto. Esses arquivos podem estar em três estados:
->+ modificado
->+ preparado
->+ consolidado
+*são arquivos que fazem parte do histórico que o Git salva do projeto. Esses arquivos podem estar em três estados:*
+ + **Modificado**   
+     *Estado onde encontram-se os arquivos novos (que não constem na lista dos ignorados) e os arquivos modificados localmente*
+ + **preparados**   
+     *São os arquivos que já estão prontos para a consolidação (commit) de sua versão estável*
+ + **consolidados**   
+     *Neste estado os arquivos já estão armazenados como versão final*
+
+Então pra resumir o assunto de um modo geral o workflow nada mais é que:
+![](https://git-scm.com/figures/18333fig0106-tn.png)
 
