@@ -6,7 +6,7 @@
 # passo a passo
 
 ### 1. CONFIMAR EM QUE BRANCH O DIRETÓRIO ESTÁ  
-   para isso é só abrir o bash na rais do diretório e ver o nome entre parenteses  
+   para isso é só abrir o bash na raiz do diretório e ver o nome entre parenteses  
    ![](https://raw.githubusercontent.com/eCostaRibeiro/BecomeABoss/master/imgsWiki/imgWiki001.png)
 
 ### 2. ANTES DE COMEÇAR A TRABALHAR FAZER UM PULL  
