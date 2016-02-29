@@ -48,9 +48,15 @@
 
 ***
 
-# observações
+# observações 1
 
 * antes de começar a fazer qualquer coisa, dê sempre um `git pull` no diretório para ver se tem alguma alteração nova  
 * o único arquivo que será trabalhado em coop de verdade será o arquivo de projeto do construct2  
 * lembre-se sempre de só dar o `git push` nos arquivos estáveis, ou seja, uma imagem/música que já esteja pronta pra uso, ou uma alteração de mecânica do personagem/inimigo sem bugs dentro do projeto Construct  
 * ser feliz
+
+***
+
+# observações 2
+Refiz toda a estrutura do diretório de arquivos, antes tínhamos um arquivo só, só que pra termos um workflow legal quebrei o projeto em vários arquivos então o diretório possui mais coisa dentro, mas continua tendo um arquivo principal, o `become a boss.caproj`.  
+Então não alterou muita coisa na verdade, só que agora podemos mexer todos ao mesmo tempo no mesmo arquivo... (=
