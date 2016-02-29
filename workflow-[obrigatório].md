@@ -7,7 +7,7 @@
 
 ### 1. CONFIMAR EM QUE BRANCH O DIRETÓRIO ESTÁ  
    para isso é só abrir o bash na raiz do diretório e ver o nome entre parenteses  
-   ![](https://raw.githubusercontent.com/eCostaRibeiro/BecomeABoss/master/imgsWiki/imgWiki001.png)
+   ![](https://github.com/eCostaRibeiro/BecomeABoss/blob/master/NAO%20META%20MAIS%20A%20MAO%20AQUI/imgWiki001.png)
 
 ### 2. ANTES DE COMEÇAR A TRABALHAR FAZER UM PULL  
    dentro do bash aplicar o comando `$ git pull origin`
